@@ -338,3 +338,8 @@ summary::-webkit-details-marker{display:none}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.product-card:hover{transform:none}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{.site-header,.to-top,.prototype,.mobile-menu{display:none}.hero,.page-hero,.statement{background:none;color:var(--ink)}}
+
+.footer-x{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;text-decoration:none}
+.footer-x:hover{text-decoration:underline}
+.footer-x svg{flex-shrink:0}
+.footer-x-handle{display:block;font-size:.875rem}
